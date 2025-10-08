@@ -1,0 +1,12 @@
+input,
+button {
+    outline: none;
+}
+
+a, Link {
+    text-decoration: none;
+}
+
+table {
+    text-align: center;
+}
